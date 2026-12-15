@@ -128,7 +128,7 @@ This is a learning repository, not a polished library — some code is simple, s
  
 ### 🚀 Keep Learning. Keep Building.
  
-**Md. Shahriar Sifat** &nbsp;·&nbsp; CSE, BUET &nbsp;·&nbsp; Section A, 2505026
+**Md. Shahriar Sifat** &nbsp;·&nbsp; CSE, BUET &nbsp;·&nbsp; 2505026
  
 <sub>Made with ❤️ and C</sub>
  
